@@ -27,41 +27,58 @@
   </header>
 
   <main>
-    <section id="home">
-      <h2>Merry Christmas!</h2>
-      <p>Discover amazing products and special gifts.</p>
-      <a href="#shop">Shop Now</a>
-    </section>
+    
+<section id="home">
+  <h2>🎄 Merry Christmas!</h2>
+  <h1>Sister Christmas Shop</h1>
+  <p>Buy Smart, Gift Better! 🎁</p>
+  <p>Discover Amazing Products & Special Gifts.</p>
+  <a href="#shop">🛍️ Shop Now</a>
+</section>
 
-    <section id="shop">
-      <h2>Our Products</h2>
-      <div id="products"></div>
-    </section>
+<section id="categories">
+  <h2>🎁 Shop by Category</h2>
+
+  <div class="category-container">
+    <div class="category-card">📱<h3>Electronics</h3></div>
+    <div class="category-card">👗<h3>Fashion</h3></div>
+    <div class="category-card">🛋️<h3>Home & Furniture</h3></div>
+    <div class="category-card">💄<h3>Beauty</h3></div>
+    <div class="category-card">🎁<h3>Christmas Gifts</h3></div>
+    <div class="category-card">👟<h3>Shoes</h3></div>
+  </div>
+</section>
 
 
-    <section id="add-product">
-  <h2>➕ Add New Product</h2>
+<section id="admin">
+    <h2>🔐 Admin Login</h2>
 
-   <input type="text" id="product-name"
-     placeholder="Product Name">
+  <input type="email" id="admin-email"
+    placeholder="Admin Email">
 
-   <input type="number" id="product-price"
-     placeholder="Price in ETB">
+  <input type="password" id="admin-password"
+    placeholder="Admin Password">
+
+  <button onclick="adminLogin()">Login</button>
+  <button onclick="adminLogout()">Logout</button>
+
+  <p id="admin-status">Not logged in</p>
+
+  <div id="add-product" hidden>
+    <h2>➕ Add New Product</h2>
+
+    <input type="text" id="product-name"
+      placeholder="Product Name">
+
+    <input type="number" id="product-price"
+      placeholder="Price in ETB">
 
     <input type="file" id="product-image"
-       accept="image/*">
+      accept="image/*">
 
-      <button onclick="addProduct()">
-       Publish Product
-      </button>
-    </section>
-    <section id="cart">
-      <h2>🛒 My Shopping Cart</h2>
-      <div id="cart-items"></div>
-      <h3>Total: <span id="total">0</span> ETB</h3>
-      <button onclick="checkout()">Checkout</button>
-    </section>
-
+    <button onclick="addProduct()">Publish Product</button>
+     </div>
+</section>
 
     <section id="posts">
       <h2>Latest Posts</h2>
@@ -74,6 +91,6 @@
     <p>Welcome to Sister Christmas Shop ❤️</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
